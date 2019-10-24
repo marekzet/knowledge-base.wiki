@@ -1,4 +1,3 @@
-# Creating API Keys
 ## API Key Generation
 Because the API key itself is an identity by which to identify the application or the user, it needs to be unique, random and non-guessable. API keys that are generated must also use Alphanumeric and special characters. An example of such an API key is `zaCELgL.0imfnc8mVLWwsAawjYr4Rx-Af50DDqtlx`.
 
