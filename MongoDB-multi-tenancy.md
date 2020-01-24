@@ -32,4 +32,4 @@ Collections (or buckets or however they call it in different DBs) are not the sa
     There are big differences in matter of size between tenants (you have many small tenants and few very large tenants).
 
 ## References
-[What is the recommended approach towards multi-tenant databases in MongoDB?](https://stackoverflow.com/questions/2748825/what-is-the-recommended-approach-towards-multi-tenant-databases-in-mongodb)
+* [What is the recommended approach towards multi-tenant databases in MongoDB?](https://stackoverflow.com/questions/2748825/what-is-the-recommended-approach-towards-multi-tenant-databases-in-mongodb)
