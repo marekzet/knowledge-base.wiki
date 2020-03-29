@@ -3,4 +3,5 @@
 * MongoDB
   * [Multi-tenancy guidelines](https://github.com/marekzet/knowledge-base/wiki/MongoDB-multi-tenancy)
   * [Storing binary data - trade-offs](https://github.com/marekzet/knowledge-base/wiki/Binary-data-trade-offs)
-* CC
+* Patterns
+  * [Events ocurrence](https://github.com/marekzet/knowledge-base/wiki/Events-Recurrence-(iCalendar))
